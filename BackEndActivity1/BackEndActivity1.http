@@ -1,0 +1,6 @@
+@BackEndActivity1_HostAddress = http://localhost:5078
+
+GET {{BackEndActivity1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
